@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoSalloni Lili - Premium German Cars</title>
+    <link rel="stylesheet" href="autosalloni.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-car"></i>
+                <span>AutoSalloni Lili</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#inventory" class="nav-link">Inventory</a></li>
+                <li><a href="#brands" class="nav-link">Brands</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to AutoSalloni Lili</h1>
+            <p class="hero-subtitle">Your Premium German Automotive Destination</p>
+            <p class="hero-description">Discover the finest selection of BMW, Mercedes-Benz, Audi, and Volkswagen vehicles</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('inventory')">View Inventory</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('contact')">Contact Us</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="car-showcase">
+                <div class="car-slide active" data-brand="bmw">
+                    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="BMW">
+                </div>
+                <div class="car-slide" data-brand="mercedes">
+                    <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mercedes-Benz">
+                </div>
+                <div class="car-slide" data-brand="audi">
+                    <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Audi">
+                </div>
+                <div class="car-slide" data-brand="volkswagen">
+                    <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Volkswagen">
+                </div>
+            </div>
+            <div class="car-indicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+                <span class="indicator" data-slide="2"></span>
+                <span class="indicator" data-slide="3"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section id="brands" class="brands">
+        <div class="container">
+            <h2 class="section-title">Our Premium Brands</h2>
+            <div class="brands-grid">
+                <div class="brand-card" data-brand="bmw">
+                    <div class="brand-logo">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <h3>BMW</h3>
+                    <p>The Ultimate Driving Machine</p>
+                    <div class="brand-stats">
+                        <span>25+ Models</span>
+                        <span>Premium Quality</span>
+                    </div>
+                </div>
+                <div class="brand-card" data-brand="mercedes">
+                    <div class="brand-logo">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Mercedes-Benz</h3>
+                    <p>The Best or Nothing</p>
+                    <div class="brand-stats">
+                        <span>30+ Models</span>
+                        <span>Luxury Defined</span>
+                    </div>
+                </div>
+                <div class="brand-card" data-brand="audi">
+                    <div class="brand-logo">
+                        <i class="fas fa-rings"></i>
+                    </div>
+                    <h3>Audi</h3>
+                    <p>Vorsprung durch Technik</p>
+                    <div class="brand-stats">
+                        <span>20+ Models</span>
+                        <span>Innovation First</span>
+                    </div>
+                </div>
+                <div class="brand-card" data-brand="volkswagen">
+                    <div class="brand-logo">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Volkswagen</h3>
+                    <p>Das Auto</p>
+                    <div class="brand-stats">
+                        <span>15+ Models</span>
+                        <span>Reliable Choice</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inventory Section -->
+    <section id="inventory" class="inventory">
+        <div class="container">
+            <h2 class="section-title">Available Inventory</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Cars</button>
+                <button class="filter-btn" data-filter="bmw">BMW</button>
+                <button class="filter-btn" data-filter="mercedes">Mercedes-Benz</button>
+                <button class="filter-btn" data-filter="audi">Audi</button>
+                <button class="filter-btn" data-filter="volkswagen">Volkswagen</button>
+            </div>
+            <div class="inventory-grid" id="inventoryGrid">
+                <!-- Cars will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Maintenance & Service</h3>
+                    <p>Professional maintenance and repair services for all German vehicles</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Warranty & Protection</h3>
+                    <p>Comprehensive warranty packages and vehicle protection plans</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Financing Options</h3>
+                    <p>Flexible financing solutions tailored to your needs</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Trade-In Service</h3>
+                    <p>Fair trade-in values for your current vehicle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>19 Cagllavica, Pristina 10000, Kosovo</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+383 43 746 606</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@autosallonilili.rks</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Fri: 9AM-6PM<br>Sat: 9AM-4PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Your Phone">
+                    </div>
+                    <div class="form-group">
+                        <select id="interest" name="interest">
+                            <option value="">Select Brand of Interest</option>
+                            <option value="bmw">BMW</option>
+                            <option value="mercedes">Mercedes-Benz</option>
+                            <option value="audi">Audi</option>
+                            <option value="volkswagen">Volkswagen</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoSalloni Lili</h3>
+                    <p>Your trusted partner for premium German automotive excellence.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#inventory">Inventory</a></li>
+                        <li><a href="#brands">Brands</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Our Brands</h4>
+                    <ul>
+                        <li><a href="#bmw">BMW</a></li>
+                        <li><a href="#mercedes">Mercedes-Benz</a></li>
+                        <li><a href="#audi">Audi</a></li>
+                        <li><a href="#volkswagen">Volkswagen</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AutoSalloni Lili. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Car Details -->
+    <div class="modal" id="carModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <!-- Car details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="autosalloni.js"></script>
+</body>
+</html>
